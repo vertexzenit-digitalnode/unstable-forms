@@ -1,5 +1,7 @@
 # Unstable Forms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25393263.svg)](https://doi.org/10.5281/zenodo.25393263)
+
 *Unstable Forms* (Formas inestables) es una serie abierta de shaders GLSL interactivos de **José Antonio Vertedor-Romero**
 (VertexZenit:DigitalNode). Se turnan en la portada de <https://vertexzenit-digitalnode.github.io/>.
 
@@ -46,7 +48,8 @@ Arrastra para girar; haz clic para cambiar la forma. Si el sistema tiene activad
 
 ## Cita
 
-Vertedor-Romero, J. A. (2026). *Unstable Forms* (versión 1.0.0) [Software].
+Vertedor-Romero, J. A. (2026). *Unstable Forms* (versión 1.0.0) [Software]. Zenodo.
+<https://doi.org/10.5281/zenodo.25393263>
 Ver `CITATION.cff`.
 
 ## Licencia
