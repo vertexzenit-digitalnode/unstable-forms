@@ -1,11 +1,11 @@
 {
-  "title": "VertexZenit Shaders: DataGEO and Interval",
+  "title": "VertexZenit Shaders",
   "upload_type": "software",
   "version": "1.0.0",
   "license": "MIT",
   "access_right": "open",
   "language": "eng",
-  "description": "<p>Two interactive GLSL shaders by VertexZenit:DigitalNode. <strong>DataGEO</strong> is a polyhedral glass with volumetric haze, echo shells and an inner geodesic mesh, first written for TouchDesigner, where audio analysis drives it, and ported to WebGL2, where the pointer does. <strong>Interval</strong> reduces a solid to evenly spaced slices that break and recompose on each click.</p>",
+  "description": "<p>Collection of interactive GLSL shaders by VertexZenit:DigitalNode. <strong>DataGEO</strong> is a polyhedral glass with volumetric haze, echo shells and an inner geodesic mesh, first written for TouchDesigner, where audio analysis drives it, and ported to WebGL2, where the pointer does. <strong>Interval</strong> reduces a solid to evenly spaced slices that break and recompose on each click.</p>",
   "creators": [
     {
       "name": "Vertedor-Romero, José Antonio",

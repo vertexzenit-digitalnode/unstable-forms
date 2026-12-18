@@ -1,7 +1,7 @@
-# VertexZenit Shaders: DataGEO e Interval
+# VertexZenit Shaders
 
-Dos shaders GLSL interactivos de **José Antonio Vertedor-Romero** (VertexZenit:DigitalNode).
-Abren la portada de <https://vertexzenit-digitalnode.github.io/>.
+Una colección en crecimiento de shaders GLSL interactivos de **José Antonio Vertedor-Romero**
+(VertexZenit:DigitalNode). Se turnan en la portada de <https://vertexzenit-digitalnode.github.io/>.
 
 [English version](README.md)
 
@@ -46,7 +46,7 @@ Arrastra para girar; haz clic para cambiar la forma. Si el sistema tiene activad
 
 ## Cita
 
-Vertedor-Romero, J. A. (2026). *VertexZenit Shaders: DataGEO and Interval* (versión 1.0.0) [Software].
+Vertedor-Romero, J. A. (2026). *VertexZenit Shaders* (versión 1.0.0) [Software].
 Ver `CITATION.cff`.
 
 ## Licencia
