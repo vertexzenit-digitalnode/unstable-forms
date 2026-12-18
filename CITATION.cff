@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or show these shaders, please cite them as below."
+type: software
+title: "VertexZenit Shaders: DataGEO and Interval"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: Vertedor-Romero
+    given-names: José Antonio
+    orcid: "https://orcid.org/0000-0003-3418-9959"
+    affiliation: Universidad Rey Juan Carlos
+url: "https://vertexzenit-digitalnode.github.io/"
+repository-code: "https://github.com/vertexzenit-digitalnode/vertexzenit-shaders"
+keywords: [GLSL, shader, WebGL2, TouchDesigner, creative coding, generative art, computational creativity]
+abstract: >-
+  Two interactive GLSL shaders by VertexZenit:DigitalNode. DataGEO is a polyhedral glass with
+  volumetric haze, echo shells and an inner geodesic mesh, first written for TouchDesigner.
+  Interval reduces a solid to evenly spaced slices that break and recompose on each click.

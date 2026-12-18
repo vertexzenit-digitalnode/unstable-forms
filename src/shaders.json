@@ -1,0 +1,16 @@
+[
+  {
+    "id": "datageo",
+    "title": "DataGEO",
+    "hint": "drag to rotate, click",
+    "file": "datageo.frag",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "interval",
+    "title": "Interval",
+    "hint": "drag to rotate, click",
+    "file": "interval.frag",
+    "date": "2026-12-17"
+  }
+]
